@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#171c24"
+    android:padding="10dp">
+    <TextView
+        android:id="@+id/widgetDay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Понедельник"
+        android:textColor="#5b9dff"
+        android:textSize="12sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:id="@+id/widgetInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Урок"
+        android:textColor="#ffffff"
+        android:textSize="15sp"/>
+</LinearLayout>
